@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Звіт з лабораторних робіт</title>
+    <style>
+        body { font-family: sans-serif; max-width: 900px; margin: 0 auto; padding: 20px; line-height: 1.6; }
+        h1, h2, h3 { color: #2c3e50; }
+        .section-box { border: 1px solid #ccc; padding: 20px; margin-bottom: 20px; border-radius: 8px; background-color: #f9f9f9; }
+        .code-block { background-color: #eee; padding: 10px; border-radius: 5px; font-family: monospace; overflow-x: auto; }
+        img { max-width: 100%; border: 1px solid #ddd; margin-top: 10px; }
+        table { border-collapse: collapse; width: 100%; margin-top: 10px; }
+        th, td { border: 1px solid #999; padding: 8px; text-align: left; }
+        th { background-color: #ddd; }
+    </style>
+</head>
+<body>
+
+    <header style="text-align: center; margin-bottom: 40px;">
+        <h1>ЗВІТНИЙ ДОКУМЕНТ</h1>
+        <h2>Лабораторна робота №1</h2>
+        <p><strong>Виконав:</strong> Студент групи ІС-XX Прізвище Ім'я</p>
+        <p><strong>Тема:</strong> Структурна розмітка. Git. GitHub.</p>
+    </header>
+
+    <section class="section-box">
+        <h2>1. Опис WEB-застосунку (MedCity)</h2>
+        <p><strong>Тема:</strong> АІС медичних організацій міста.</p>
+        <p><strong>Мета:</strong> Створення веб-інтерфейсу для автоматизації обліку пацієнтів, лікарів та ресурсів лікарень.</p>
+        <p><strong>Бізнес-логіка:</strong> Система дозволяє переглядати структуру лікарень, графік роботи лікарів, вести облік пацієнтів та вільних ліжок у стаціонарі.</p>
+        <h3>Вимоги:</h3>
+        <ul>
+            <li>Відображення списку лікарів та їх спеціалізації.</li>
+            <li>Можливість пошуку пацієнта за прізвищем.</li>
+            <li>Адаптивний інтерфейс та семантична верстка.</li>
+        </ul>
+    </section>
+
+    <section class="section-box">
+        <h2>2. Робота з таблицями</h2>
+        
+        <h3>Теоретичні відомості:</h3>
+        <p>Для створення таблиць використовується тег <code>&lt;table&gt;</code>. Рядки задаються тегом <code>&lt;tr&gt;</code> (table row), клітинки заголовків — <code>&lt;th&gt;</code> (table header), звичайні клітинки — <code>&lt;td&gt;</code> (table data). Основні атрибути: <code>border</code> (рамка), <code>colspan</code> (об'єднання стовпців).</p>
+
+        <h3>Приклад коду з мого проєкту:</h3>
+        <div class="code-block">
+            &lt;table border="1"&gt;<br>
+            &nbsp;&nbsp;&lt;tr&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;th&gt;ПІБ Лікаря&lt;/th&gt; &lt;th&gt;Спеціалізація&lt;/th&gt;<br>
+            &nbsp;&nbsp;&lt;/tr&gt;<br>
+            &nbsp;&nbsp;&lt;tr&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;td&gt;Петренко І.І.&lt;/td&gt; &lt;td&gt;Хірург&lt;/td&gt;<br>
+            &nbsp;&nbsp;&lt;/tr&gt;<br>
+            &lt;/table&gt;
+        </div>
+
+        <h3>Скріншот таблиці:</h3>
+        <p><em>(Вставте сюди скріншот: зробіть фото таблиці з сайту MedCity, назвіть його screen_table.png і покладіть у папку)</em></p>
+        <img src="screen_table.png" alt="Скріншот таблиці">
+    </section>
+
+    <section class="section-box">
+        <h2>3. Робота із зображеннями</h2>
+        
+        <h3>Теоретичні відомості:</h3>
+        <p>Зображення додаються одинарним тегом <code>&lt;img&gt;</code>. Обов'язкові атрибути: <code>src</code> (шлях до файлу) та <code>alt</code> (альтернативний текст, якщо картинка не завантажилась). Також можна вказати <code>width</code> та <code>height</code>.</p>
+
+        <h3>Приклад коду:</h3>
+        <div class="code-block">
+            &lt;img src="medcity.png" alt="Фото лікарні" width="400"&gt;
+        </div>
+
+        <h3>Скріншот зображення на сторінці:</h3>
+        <img src="screen_img.png" alt="Скріншот картинки">
+    </section>
+
+    <section class="section-box">
+        <h2>4. Робота зі списками</h2>
+        
+        <h3>Теоретичні відомості:</h3>
+        <p>Існує два основні види списків: нумеровані <code>&lt;ol&gt;</code> (ordered list) та марковані <code>&lt;ul&gt;</code> (unordered list). Елементи списку позначаються тегом <code>&lt;li&gt;</code> (list item).</p>
+
+        <h3>Приклад коду:</h3>
+        <div class="code-block">
+            &lt;ul&gt;<br>
+            &nbsp;&nbsp;&lt;li&gt;Хірургічне відділення&lt;/li&gt;<br>
+            &nbsp;&nbsp;&lt;li&gt;Терапевтичне відділення&lt;/li&gt;<br>
+            &lt;/ul&gt;
+        </div>
+
+        <h3>Скріншот списку:</h3>
+        <img src="screen_list.png" alt="Скріншот списку">
+    </section>
+
+    <section class="section-box">
+        <h2>Висновки</h2>
+        <p>Під час виконання лабораторної роботи №1 я створив власний репозиторій на GitHub, оволодів базовими командами git (commit, push, clone). Розробив структуру веб-застосунку "MedCity" використовуючи семантичні теги HTML5, таблиці, форми та списки. Навчився публікувати сайт за допомогою GitHub Pages.</p>
+    </section>
+
+    <section class="section-box" style="background-color: #e8f4fd;">
+        <h2>Посилання на проєкти</h2>
+        <ul>
+            <li>
+                <strong>Репозиторій WEB-застосунку (Код):</strong> <br>
+                <a href="https://borsukiyu-zpi51-star.github.io/IP-zp51_appWEB-BorsukInna-FIOT-2025/" target="_blank">Посилання на GitHub (MedCity)</a>
+            </li>
+            <li>
+                <strong>Жива сторінка WEB-застосунку (Сайт):</strong> <br>
+                <a href="https://borsukiyu-zpi51-star.github.io/IP-zp51_appWEB-BorsukInna-FIOT-2025/" target="_blank">Посилання на GitHub Pages (MedCity)</a>
+            </li>
+            <li>
+                <strong>Репозиторій Звіту (Цей код):</strong> <br>
+                <a href="https://borsukiyu-zpi51-star.github.io/IP-zp51_appWEB-BorsukInna-FIOT-2025/" target="_blank">Посилання на GitHub (Record)</a>
+            </li>
+            <li>
+                <strong>Жива сторінка Звіту:</strong> <br>
+                <a href="https://borsukiyu-zpi51-star.github.io/IP-zp51_appWEB-BorsukInna-FIOT-2025/" target="_blank">Посилання на GitHub Pages (Record)</a>
+            </li>
+        </ul>
+    </section>
+
+</body>
+</html>
